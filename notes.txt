@@ -1,0 +1,2 @@
+From today discussion, we learn to log in from cmd to github to log in and switch email there.
+make a branch, semi code in nano and save it. Our First making notes in nano. 
